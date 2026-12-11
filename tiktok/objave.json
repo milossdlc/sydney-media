@@ -70,6 +70,24 @@
     "devotion/sj-reel-09-1080x1920.mp4"
    ],
    "buffer_id": "6b1a5c8fdaef79825d8823b4"
+  },
+  {
+   "kada": "2026-12-19T20:00+01:00",
+   "fajlovi": [
+    "devotion/sj-story-01-1080x1920.jpg",
+    "devotion/sj-story-quote-01-1080x1920.jpg",
+    "devotion/sj-story-quote-05-1080x1920.jpg",
+    "devotion/sj-story-06-1080x1920.jpg",
+    "devotion/sj-story-quote-03-1080x1920.jpg"
+   ],
+   "buffer_id": "6b1bb5e62157cbf4de6f23a1"
+  },
+  {
+   "kada": "2026-12-20T01:00+01:00",
+   "fajlovi": [
+    "devotion/sj-reel-24-1080x1920.mp4"
+   ],
+   "buffer_id": "6b1bb5e6c1057e0cdfe996df"
   }
  ]
 }
