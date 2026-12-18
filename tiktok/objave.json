@@ -76,12 +76,15 @@
   {
    "kada": "2026-12-19T20:00+01:00",
    "fajlovi": [
-    "devotion/sj-story-01-1080x1920.jpg",
-    "devotion/sj-story-quote-01-1080x1920.jpg",
-    "devotion/sj-story-quote-05-1080x1920.jpg",
-    "devotion/sj-story-06-1080x1920.jpg",
-    "devotion/sj-story-quote-03-1080x1920.jpg"
+    "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-01-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-02-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-03-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-04-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-05-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-06-1080x1920.jpg"
    ],
+   "format": "slajdsou",
+   "ocena": 7.83,
    "buffer_id": "6b1bb5e62157cbf4de6f23a1"
   },
   {
