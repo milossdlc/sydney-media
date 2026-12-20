@@ -152,6 +152,46 @@
       "format": "video-govor",
       "buffer_id": "6b246f80c0c7ba1de1610e14",
       "napomena": "dorada 18.12. (alati/video/doradi.py, kartice #69 i #73): kraj sa zvukom, poziv na Amazon; Milos 18.12. 00:22: ide posle provere logike, AI gresaka i kvaliteta"
+    },
+    {
+      "kada": "2026-12-24T20:00+01:00",
+      "fajlovi": [
+        "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-01-1080x1920.jpg",
+        "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-02-1080x1920.jpg",
+        "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-03-1080x1920.jpg",
+        "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-04-1080x1920.jpg",
+        "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-05-1080x1920.jpg"
+      ],
+      "format": "slajdsou",
+      "ocena": 7.75,
+      "buffer_id": "6b27b459ba690c34a13bc17a"
+    },
+    {
+      "kada": "2026-12-25T20:00+01:00",
+      "fajlovi": [
+        "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-01-1080x1920.jpg",
+        "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-02-1080x1920.jpg",
+        "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-03-1080x1920.jpg",
+        "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-04-1080x1920.jpg",
+        "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-05-1080x1920.jpg",
+        "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-06-1080x1920.jpg"
+      ],
+      "format": "slajdsou",
+      "ocena": 7.67,
+      "buffer_id": "6b27b459c7a6e541bd2bc718"
+    },
+    {
+      "kada": "2026-12-26T20:00+01:00",
+      "fajlovi": [
+        "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-01-1080x1920.jpg",
+        "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-02-1080x1920.jpg",
+        "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-03-1080x1920.jpg",
+        "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-04-1080x1920.jpg",
+        "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-05-1080x1920.jpg"
+      ],
+      "format": "slajdsou",
+      "ocena": 7.58,
+      "buffer_id": "6b27b45a425e7504c49bb6f6"
     }
   ]
 }
