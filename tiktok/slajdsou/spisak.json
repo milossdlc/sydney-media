@@ -1,244 +1,337 @@
 {
-  "opis": "Sydney TikTok slajdsou (Photo Mode): gotovi kompleti slajdova. Zakazuje se samo komplet sa ocenom nezavisnog sudije 7,5 ili vise (polje ocena) i praznim buffer_id. Redosled slika je redosled u polju slike.",
-  "slajdsou": [
+ "opis": "Sydney TikTok slajdsou (Photo Mode): gotovi kompleti slajdova. Zakazuje se samo komplet sa ocenom nezavisnog sudije 7,5 ili vise (polje ocena) i praznim buffer_id. Redosled slika je redosled u polju slike.",
+ "slajdsou": [
+  {
+   "id": "sj-ss01-choice",
+   "ocena": 8.0,
+   "kada": "2026-12-18T20:00+01:00",
+   "buffer_id": "6b243c4a80d995fd03b16ca6",
+   "knjiga": "01-devotion",
+   "title": "Golden heir or the Collector? 🖤 Devotion, a dark secret society romance",
+   "caption": "Vigil night: Lowe has to hang her lantern on one man's hook, with her mother watching 🖤 The golden heir or the Order's Collector, who would you choose?\n\nDevotion by Sydney Jacobson, a dark secret society romance. Read the first chapter free on Amazon: search “Devotion Sydney Jacobson”. Free on Kindle Unlimited.\n\n#darkromance #booktok #lovetriangle #morallygrey #secretsociety #darkromancebooks #forbiddenromance #romancebooks",
+   "slike": [
     {
-      "id": "sj-ss01-choice",
-      "ocena": 8.0,
-      "kada": "2026-12-18T20:00+01:00",
-      "buffer_id": "6b243c4a80d995fd03b16ca6",
-      "knjiga": "01-devotion",
-      "title": "Golden heir or the Collector? 🖤 Devotion, a dark secret society romance",
-      "caption": "Vigil night: Lowe has to hang her lantern on one man's hook, with her mother watching 🖤 The golden heir or the Order's Collector, who would you choose?\n\nDevotion by Sydney Jacobson, a dark secret society romance. Read the first chapter free on Amazon: search “Devotion Sydney Jacobson”. Free on Kindle Unlimited.\n\n#darkromance #booktok #lovetriangle #morallygrey #secretsociety #darkromancebooks #forbiddenromance #romancebooks",
-      "slike": [
-        {
-          "fajl": "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-01-1080x1920.jpg",
-          "alt": "Who would you choose?"
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-02-1080x1920.jpg",
-          "alt": "Vigil night Every Ward carries one lantern. The man whose hook she hangs it on keeps her until the tide takes one of them."
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-03-1080x1920.jpg",
-          "alt": "Everyone expects her at the hook marked ASHCOMBE. She walks past it."
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-04-1080x1920.jpg",
-          "alt": "Theo's smile cracks. Only for a second. There is nothing kind beneath it."
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-05-1080x1920.jpg",
-          "alt": "She stops at VALE. The Collector has to answer in front of all of them. “Devotion until the tide takes us.”"
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-06-1080x1920.jpg",
-          "alt": "Then he leans in, his mouth near her ear. “You just made yourself my problem.”"
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-07-1080x1920.jpg",
-          "alt": "Cover of Devotion by Sydney Jacobson. Read it on Amazon search: Devotion Sydney Jacobson"
-        }
-      ]
+     "fajl": "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-01-1080x1920.jpg",
+     "alt": "Who would you choose?"
     },
     {
-      "id": "sj-ss03-then-run",
-      "ocena": 7.83,
-      "kada": "2026-12-22T20:00+01:00",
-      "buffer_id": "6b1bb5e62157cbf4de6f23a1",
-      "knjiga": "01-devotion",
-      "title": "Would you run if you knew he'd catch you? 🖤 Devotion, dark romance",
-      "caption": "Lowe's fiancé called it sick. The Order's Collector asked for her rules first, then gave her a mile of fog and a head start 🖤 Would you run?\n\nDevotion by Sydney Jacobson, a dark secret society romance. Read the first chapter free on Amazon: search “Devotion Sydney Jacobson”. Free on Kindle Unlimited.\n\n#darkromance #booktok #morallygrey #hefallsfirst #secretsociety #darkromancebooks #romancebooks #darkromancereads",
-      "slike": [
-        {
-          "fajl": "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-01-1080x1920.jpg",
-          "alt": "Would you run if you knew he'd catch you?"
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-02-1080x1920.jpg",
-          "alt": "Lowe asked her perfect fiancé to hold her wrists. Theo “That's sick, Marlowe.”"
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-03-1080x1920.jpg",
-          "alt": "She told the Collector the truth: she wants to be chased. And caught. He didn't flinch. He asked for her rules."
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-04-1080x1920.jpg",
-          "alt": "A mile of causeway. Fog. One hour before the tide comes back."
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-05-1080x1920.jpg",
-          "alt": "Cassian “Still want to run?” Lowe “Yes.” Cassian “Then run.”"
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-06-1080x1920.jpg",
-          "alt": "Cover of Devotion by Sydney Jacobson. Read it on Amazon search: Devotion Sydney Jacobson"
-        }
-      ],
-      "napomena": "19.12. 20:00 Buffer greska: TikTok ne objavljuje foto objave (incident kod TikToka); 20.12. prebaceno na 22.12. 20:00"
+     "fajl": "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-02-1080x1920.jpg",
+     "alt": "Vigil night Every Ward carries one lantern. The man whose hook she hangs it on keeps her until the tide takes one of them."
     },
     {
-      "id": "sj-ss04-rules",
-      "ocena": 7.67,
-      "kada": "2026-12-21T20:00+01:00",
-      "buffer_id": "6b24efe593eccca857c2f10c",
-      "knjiga": "01-devotion",
-      "title": "Would you survive the Marrow Order? 🖤 Devotion, dark secret society romance",
-      "caption": "Before you can join the Marrow Order, you put your hand on the Ledger and read its rules 🖤 Which one would break you first?\n\nDevotion by Sydney Jacobson, a dark secret society romance. Search “Devotion Sydney Jacobson” on Amazon.\n\n#darkromance #booktok #secretsociety #darkacademia #darkromancebooks #morallygrey #booktoker #romancebooks",
-      "slike": [
-        {
-          "fajl": "tiktok/slajdsou/sj-ss04-rules/sj-ss04-rules-01-1080x1920.jpg",
-          "alt": "Would you survive this secret society? Read what stands between your name and the water."
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss04-rules/sj-ss04-rules-02-1080x1920.jpg",
-          "alt": "Rule 1 Every debt is collected. Rule 2 No one leaves at high water."
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss04-rules/sj-ss04-rules-03-1080x1920.jpg",
-          "alt": "Rule 3 A Ward chooses by lantern, and the choice holds until the tide takes one of them."
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss04-rules/sj-ss04-rules-04-1080x1920.jpg",
-          "alt": "…and Rule 6 A Keeper who breaks his oath goes to the water."
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss04-rules/sj-ss04-rules-05-1080x1920.jpg",
-          "alt": "Cover of Devotion by Sydney Jacobson. “Devotion until the tide takes us.” Devotion by Sydney Jacobson. On Amazon, in Kindle Unlimited."
-        }
-      ]
+     "fajl": "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-03-1080x1920.jpg",
+     "alt": "Everyone expects her at the hook marked ASHCOMBE. She walks past it."
     },
     {
-      "id": "sj-ss05-masks",
-      "ocena": 7.67,
-      "kada": "2026-12-20T20:00+01:00",
-      "buffer_id": "6b1e58debee0e9daaecbc581",
-      "knjiga": "01-devotion",
-      "title": "POV: a masked stranger asks what you want 🖤 Devotion, dark romance",
-      "caption": "Masquerade night. A stranger in a black mask asks Lowe what she wants, and for once she tells the truth 🖤 Would you have said it again?\n\nDevotion by Sydney Jacobson, a dark secret society romance. Read the first chapter free on Amazon: search “Devotion Sydney Jacobson”. Free on Kindle Unlimited.\n\n#darkromance #booktok #maskedstranger #secretsociety #darkromancebooks #morallygrey #forbiddenromance #romancebooks",
-      "slike": [
-        {
-          "fajl": "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-01-1080x1920.jpg",
-          "alt": "POV: a masked stranger asks what you want."
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-02-1080x1920.jpg",
-          "alt": "Masquerade night. She's hiding from the party. A man in a black mask finds her. The stranger “Want me gone?”"
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-03-1080x1920.jpg",
-          "alt": "Lowe “I want someone to want me too much.”"
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-04-1080x1920.jpg",
-          "alt": "Lowe “Kiss me.” The stranger “Say it again.”"
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-05-1080x1920.jpg",
-          "alt": "He holds her wrists to the shelf. Then the midnight bell. The stranger “Choose carefully.”"
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-06-1080x1920.jpg",
-          "alt": "Cover of Devotion by Sydney Jacobson. Read it on Amazon search: Devotion Sydney Jacobson"
-        }
-      ],
-      "napomena": "Krug 1 (18.12.): 7,67, prolazi (stop 7: ista dva lica na pet slajdova); zakazan 20.12. u 20:00 umesto starog kompleta citata."
+     "fajl": "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-04-1080x1920.jpg",
+     "alt": "Theo's smile cracks. Only for a second. There is nothing kind beneath it."
     },
     {
-      "id": "sj-ss06-touch-her",
-      "ocena": 7.75,
-      "kada": "2026-12-24T20:00+01:00",
-      "buffer_id": "6b27b459ba690c34a13bc17a",
-      "knjiga": "01-devotion",
-      "title": "“Touch her. Lose the hand.” 🖤 Devotion, dark romance",
-      "caption": "Founders' Eve dinner. The man Lowe didn't choose reaches for her arm, and the Collector says five words 🖤 Too much, or exactly enough? 👇\n\nDevotion by Sydney Jacobson, a dark secret society romance. Read the first chapter free on Amazon: search “Devotion Sydney Jacobson”. Free on Kindle Unlimited.\n\n#darkromance #booktok #touchherandyoudie #morallygrey #secretsociety #darkromancebooks #possessivehero #romancebooks",
-      "slike": [
-        {
-          "fajl": "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-01-1080x1920.jpg",
-          "alt": "Cassian “Touch her. Lose the hand.”"
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-02-1080x1920.jpg",
-          "alt": "Founders' Eve dinner. The man she didn't choose sits three places down. Theo “Marlowe. You look lovely.” Lowe “I'm hungry.”"
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-03-1080x1920.jpg",
-          "alt": "Her mother walks in, passes her and goes straight to Theo. Theo just smiles."
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-04-1080x1920.jpg",
-          "alt": "Theo rises as she passes. His hand comes out toward her bare arm. Cassian “Touch her. Lose the hand.” He says it low. Theo's fingers stop an inch from her skin."
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-05-1080x1920.jpg",
-          "alt": "Cover of Devotion by Sydney Jacobson. Read it on Amazon search: Devotion Sydney Jacobson"
-        }
-      ]
+     "fajl": "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-05-1080x1920.jpg",
+     "alt": "She stops at VALE. The Collector has to answer in front of all of them. “Devotion until the tide takes us.”"
     },
     {
-      "id": "sj-ss08-lantern-warning",
-      "ocena": 7.58,
-      "kada": "2026-12-26T20:00+01:00",
-      "buffer_id": "6b27b45a425e7504c49bb6f6",
-      "knjiga": "01-devotion",
-      "title": "POV: the Collector warns you off your fiancé 🖤 Devotion, dark romance",
-      "caption": "Top of the bell tower. The Collector catches Lowe lying about why she came, then gives her one warning 🖤 Would you light Theo's lantern anyway? 👇\n\nDevotion by Sydney Jacobson, a dark secret society romance. Read the first chapter free on Amazon: search “Devotion Sydney Jacobson”. Free on Kindle Unlimited.\n\n#darkromance #booktok #morallygrey #secretsociety #darkacademia #darkromancebooks #villainromance #romancebooks",
-      "slike": [
-        {
-          "fajl": "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-01-1080x1920.jpg",
-          "alt": "POV: the Collector warns you off your fiancé."
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-02-1080x1920.jpg",
-          "alt": "Top of the bell tower. She came to play the bells. He climbs up after her. Cassian “Why are you really here?” Lowe “I transferred. Theo's here. We wanted to be together.”"
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-03-1080x1920.jpg",
-          "alt": "Lowe “You drag women out of the ocean and then demand their college applications?” Cassian “Only the ones who lie to me.”"
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-04-1080x1920.jpg",
-          "alt": "Cassian “Don't light Theo's lantern.” Lowe “Why?” Cassian “Because if you do, one day I'll be the one sent to collect you.”"
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-05-1080x1920.jpg",
-          "alt": "Cover of Devotion by Sydney Jacobson. Read it on Amazon search: Devotion Sydney Jacobson"
-        }
-      ]
+     "fajl": "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-06-1080x1920.jpg",
+     "alt": "Then he leans in, his mouth near her ear. “You just made yourself my problem.”"
     },
     {
-      "id": "sj-ss07-watch",
-      "ocena": 7.67,
-      "kada": "2026-12-25T20:00+01:00",
-      "buffer_id": "6b27b459c7a6e541bd2bc718",
-      "knjiga": "01-devotion",
-      "title": "His watch stopped at 02:17 🖤 Devotion, dark romance",
-      "caption": "Theo brought white roses and told her Ivy had the same dark little moods. Then Lowe saw his watch 🖤 Still a green flag? 👇\n\nDevotion by Sydney Jacobson, a dark secret society romance. Read the first chapter free on Amazon: search “Devotion Sydney Jacobson”. Free on Kindle Unlimited.\n\n#darkromance #booktok #redflags #secretsociety #darkromancebooks #mysteryromance #morallygrey #booktoker",
-      "slike": [
-        {
-          "fajl": "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-01-1080x1920.jpg",
-          "alt": "Her fiancé's watch stopped at 02:17. He still wears it."
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-02-1080x1920.jpg",
-          "alt": "Theo brings white roses to her room. His smile stays gentle. Theo “Your dark little moods. Ivy had them too.”"
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-03-1080x1920.jpg",
-          "alt": "Ivy was her cousin. Lowe “She was funny.” Theo “Yes. Until she wasn't.”"
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-04-1080x1920.jpg",
-          "alt": "Last April, they said Ivy drowned. High water that night: 02:17."
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-05-1080x1920.jpg",
-          "alt": "He sits beside her. His watch stopped at two seventeen. Lowe “Why wear it?” Theo “Because I like it. Must everything work perfectly to deserve keeping?”"
-        },
-        {
-          "fajl": "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-06-1080x1920.jpg",
-          "alt": "Cover of Devotion by Sydney Jacobson. Read it on Amazon search: Devotion Sydney Jacobson"
-        }
-      ]
+     "fajl": "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-07-1080x1920.jpg",
+     "alt": "Cover of Devotion by Sydney Jacobson. Read it on Amazon search: Devotion Sydney Jacobson"
     }
-  ]
+   ]
+  },
+  {
+   "id": "sj-ss03-then-run",
+   "ocena": 7.83,
+   "kada": "2026-12-22T20:00+01:00",
+   "buffer_id": "6b1bb5e62157cbf4de6f23a1",
+   "knjiga": "01-devotion",
+   "title": "Would you run if you knew he'd catch you? 🖤 Devotion, dark romance",
+   "caption": "Lowe's fiancé called it sick. The Order's Collector asked for her rules first, then gave her a mile of fog and a head start 🖤 Would you run?\n\nDevotion by Sydney Jacobson, a dark secret society romance. Read the first chapter free on Amazon: search “Devotion Sydney Jacobson”. Free on Kindle Unlimited.\n\n#darkromance #booktok #morallygrey #hefallsfirst #secretsociety #darkromancebooks #romancebooks #darkromancereads",
+   "slike": [
+    {
+     "fajl": "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-01-1080x1920.jpg",
+     "alt": "Would you run if you knew he'd catch you?"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-02-1080x1920.jpg",
+     "alt": "Lowe asked her perfect fiancé to hold her wrists. Theo “That's sick, Marlowe.”"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-03-1080x1920.jpg",
+     "alt": "She told the Collector the truth: she wants to be chased. And caught. He didn't flinch. He asked for her rules."
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-04-1080x1920.jpg",
+     "alt": "A mile of causeway. Fog. One hour before the tide comes back."
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-05-1080x1920.jpg",
+     "alt": "Cassian “Still want to run?” Lowe “Yes.” Cassian “Then run.”"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-06-1080x1920.jpg",
+     "alt": "Cover of Devotion by Sydney Jacobson. Read it on Amazon search: Devotion Sydney Jacobson"
+    }
+   ],
+   "napomena": "19.12. 20:00 Buffer greska: TikTok ne objavljuje foto objave (incident kod TikToka); 20.12. prebaceno na 22.12. 20:00"
+  },
+  {
+   "id": "sj-ss04-rules",
+   "ocena": 7.67,
+   "kada": "2026-12-21T20:00+01:00",
+   "buffer_id": "6b24efe593eccca857c2f10c",
+   "knjiga": "01-devotion",
+   "title": "Would you survive the Marrow Order? 🖤 Devotion, dark secret society romance",
+   "caption": "Before you can join the Marrow Order, you put your hand on the Ledger and read its rules 🖤 Which one would break you first?\n\nDevotion by Sydney Jacobson, a dark secret society romance. Search “Devotion Sydney Jacobson” on Amazon.\n\n#darkromance #booktok #secretsociety #darkacademia #darkromancebooks #morallygrey #booktoker #romancebooks",
+   "slike": [
+    {
+     "fajl": "tiktok/slajdsou/sj-ss04-rules/sj-ss04-rules-01-1080x1920.jpg",
+     "alt": "Would you survive this secret society? Read what stands between your name and the water."
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss04-rules/sj-ss04-rules-02-1080x1920.jpg",
+     "alt": "Rule 1 Every debt is collected. Rule 2 No one leaves at high water."
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss04-rules/sj-ss04-rules-03-1080x1920.jpg",
+     "alt": "Rule 3 A Ward chooses by lantern, and the choice holds until the tide takes one of them."
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss04-rules/sj-ss04-rules-04-1080x1920.jpg",
+     "alt": "…and Rule 6 A Keeper who breaks his oath goes to the water."
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss04-rules/sj-ss04-rules-05-1080x1920.jpg",
+     "alt": "Cover of Devotion by Sydney Jacobson. “Devotion until the tide takes us.” Devotion by Sydney Jacobson. On Amazon, in Kindle Unlimited."
+    }
+   ]
+  },
+  {
+   "id": "sj-ss05-masks",
+   "ocena": 7.67,
+   "kada": "2026-12-20T20:00+01:00",
+   "buffer_id": "6b1e58debee0e9daaecbc581",
+   "knjiga": "01-devotion",
+   "title": "POV: a masked stranger asks what you want 🖤 Devotion, dark romance",
+   "caption": "Masquerade night. A stranger in a black mask asks Lowe what she wants, and for once she tells the truth 🖤 Would you have said it again?\n\nDevotion by Sydney Jacobson, a dark secret society romance. Read the first chapter free on Amazon: search “Devotion Sydney Jacobson”. Free on Kindle Unlimited.\n\n#darkromance #booktok #maskedstranger #secretsociety #darkromancebooks #morallygrey #forbiddenromance #romancebooks",
+   "slike": [
+    {
+     "fajl": "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-01-1080x1920.jpg",
+     "alt": "POV: a masked stranger asks what you want."
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-02-1080x1920.jpg",
+     "alt": "Masquerade night. She's hiding from the party. A man in a black mask finds her. The stranger “Want me gone?”"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-03-1080x1920.jpg",
+     "alt": "Lowe “I want someone to want me too much.”"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-04-1080x1920.jpg",
+     "alt": "Lowe “Kiss me.” The stranger “Say it again.”"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-05-1080x1920.jpg",
+     "alt": "He holds her wrists to the shelf. Then the midnight bell. The stranger “Choose carefully.”"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-06-1080x1920.jpg",
+     "alt": "Cover of Devotion by Sydney Jacobson. Read it on Amazon search: Devotion Sydney Jacobson"
+    }
+   ],
+   "napomena": "Krug 1 (18.12.): 7,67, prolazi (stop 7: ista dva lica na pet slajdova); zakazan 20.12. u 20:00 umesto starog kompleta citata."
+  },
+  {
+   "id": "sj-ss06-touch-her",
+   "ocena": 7.75,
+   "kada": "2026-12-24T20:00+01:00",
+   "buffer_id": "6b27b459ba690c34a13bc17a",
+   "knjiga": "01-devotion",
+   "title": "“Touch her. Lose the hand.” 🖤 Devotion, dark romance",
+   "caption": "Founders' Eve dinner. The man Lowe didn't choose reaches for her arm, and the Collector says five words 🖤 Too much, or exactly enough? 👇\n\nDevotion by Sydney Jacobson, a dark secret society romance. Read the first chapter free on Amazon: search “Devotion Sydney Jacobson”. Free on Kindle Unlimited.\n\n#darkromance #booktok #touchherandyoudie #morallygrey #secretsociety #darkromancebooks #possessivehero #romancebooks",
+   "slike": [
+    {
+     "fajl": "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-01-1080x1920.jpg",
+     "alt": "Cassian “Touch her. Lose the hand.”"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-02-1080x1920.jpg",
+     "alt": "Founders' Eve dinner. The man she didn't choose sits three places down. Theo “Marlowe. You look lovely.” Lowe “I'm hungry.”"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-03-1080x1920.jpg",
+     "alt": "Her mother walks in, passes her and goes straight to Theo. Theo just smiles."
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-04-1080x1920.jpg",
+     "alt": "Theo rises as she passes. His hand comes out toward her bare arm. Cassian “Touch her. Lose the hand.” He says it low. Theo's fingers stop an inch from her skin."
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-05-1080x1920.jpg",
+     "alt": "Cover of Devotion by Sydney Jacobson. Read it on Amazon search: Devotion Sydney Jacobson"
+    }
+   ]
+  },
+  {
+   "id": "sj-ss08-lantern-warning",
+   "ocena": 7.58,
+   "kada": "2026-12-26T20:00+01:00",
+   "buffer_id": "6b27b45a425e7504c49bb6f6",
+   "knjiga": "01-devotion",
+   "title": "POV: the Collector warns you off your fiancé 🖤 Devotion, dark romance",
+   "caption": "Top of the bell tower. The Collector catches Lowe lying about why she came, then gives her one warning 🖤 Would you light Theo's lantern anyway? 👇\n\nDevotion by Sydney Jacobson, a dark secret society romance. Read the first chapter free on Amazon: search “Devotion Sydney Jacobson”. Free on Kindle Unlimited.\n\n#darkromance #booktok #morallygrey #secretsociety #darkacademia #darkromancebooks #villainromance #romancebooks",
+   "slike": [
+    {
+     "fajl": "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-01-1080x1920.jpg",
+     "alt": "POV: the Collector warns you off your fiancé."
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-02-1080x1920.jpg",
+     "alt": "Top of the bell tower. She came to play the bells. He climbs up after her. Cassian “Why are you really here?” Lowe “I transferred. Theo's here. We wanted to be together.”"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-03-1080x1920.jpg",
+     "alt": "Lowe “You drag women out of the ocean and then demand their college applications?” Cassian “Only the ones who lie to me.”"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-04-1080x1920.jpg",
+     "alt": "Cassian “Don't light Theo's lantern.” Lowe “Why?” Cassian “Because if you do, one day I'll be the one sent to collect you.”"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-05-1080x1920.jpg",
+     "alt": "Cover of Devotion by Sydney Jacobson. Read it on Amazon search: Devotion Sydney Jacobson"
+    }
+   ]
+  },
+  {
+   "id": "sj-ss07-watch",
+   "ocena": 7.67,
+   "kada": "2026-12-25T20:00+01:00",
+   "buffer_id": "6b27b459c7a6e541bd2bc718",
+   "knjiga": "01-devotion",
+   "title": "His watch stopped at 02:17 🖤 Devotion, dark romance",
+   "caption": "Theo brought white roses and told her Ivy had the same dark little moods. Then Lowe saw his watch 🖤 Still a green flag? 👇\n\nDevotion by Sydney Jacobson, a dark secret society romance. Read the first chapter free on Amazon: search “Devotion Sydney Jacobson”. Free on Kindle Unlimited.\n\n#darkromance #booktok #redflags #secretsociety #darkromancebooks #mysteryromance #morallygrey #booktoker",
+   "slike": [
+    {
+     "fajl": "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-01-1080x1920.jpg",
+     "alt": "Her fiancé's watch stopped at 02:17. He still wears it."
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-02-1080x1920.jpg",
+     "alt": "Theo brings white roses to her room. His smile stays gentle. Theo “Your dark little moods. Ivy had them too.”"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-03-1080x1920.jpg",
+     "alt": "Ivy was her cousin. Lowe “She was funny.” Theo “Yes. Until she wasn't.”"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-04-1080x1920.jpg",
+     "alt": "Last April, they said Ivy drowned. High water that night: 02:17."
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-05-1080x1920.jpg",
+     "alt": "He sits beside her. His watch stopped at two seventeen. Lowe “Why wear it?” Theo “Because I like it. Must everything work perfectly to deserve keeping?”"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-06-1080x1920.jpg",
+     "alt": "Cover of Devotion by Sydney Jacobson. Read it on Amazon search: Devotion Sydney Jacobson"
+    }
+   ]
+  },
+  {
+   "id": "sj-ss09-drowned-chapel",
+   "ocena": 8.2,
+   "kada": "2026-12-28T20:00+01:00",
+   "buffer_id": "rezervisano: paket 25.12-04.01",
+   "knjiga": "01-devotion",
+   "title": "Would you bleed for a man you barely trust? 🖤 Devotion, free Jan 2 to 4",
+   "caption": "A chapel the sea gives back for one low tide, a knife, and the Order's Collector asking Lowe if she wants this 🖤 Would you have said yes?\n\nDevotion by Sydney Jacobson, a dark secret society romance. FREE on Kindle January 2 to 4. Search “Devotion Sydney Jacobson” on Amazon.\n\n#darkromance #booktok #secretsociety #morallygrey #gothicromance #darkromancebooks #freekindlebooks #romancebooks",
+   "slike": [
+    {
+     "fajl": "tiktok/slajdsou/sj-ss09-drowned-chapel/sj-ss09-drowned-chapel-01-1080x1920.jpg",
+     "alt": "Would you bleed for a man you barely trust?"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss09-drowned-chapel/sj-ss09-drowned-chapel-02-1080x1920.jpg",
+     "alt": "October king tide. The whole Order goes down the cliff by lantern light. Cassian “Still good?” Lowe “Ask me somewhere with a floor.”"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss09-drowned-chapel/sj-ss09-drowned-chapel-03-1080x1920.jpg",
+     "alt": "A ruined chapel under the sea. The Warden holds out a knife. One drop each. Cassian “Do you want this?”"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss09-drowned-chapel/sj-ss09-drowned-chapel-04-1080x1920.jpg",
+     "alt": "She says yes. Then she says the vow out loud. Lowe “Devotion until the tide takes us.”"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss09-drowned-chapel/sj-ss09-drowned-chapel-05-1080x1920.jpg",
+     "alt": "Cover of Devotion by Sydney Jacobson. FREE on Kindle January 2 to 4 Amazon: Devotion Sydney Jacobson"
+    }
+   ]
+  },
+  {
+   "id": "sj-ss10-first-read",
+   "ocena": 7.7,
+   "kada": "2026-12-31T20:00+01:00",
+   "buffer_id": "rezervisano: paket 25.12-04.01",
+   "knjiga": "01-devotion",
+   "title": "Your first dark read of 2027: free Jan 2 to 4 🖤 Devotion",
+   "caption": "He pulled Lowe out of the sea, then told her to go home 🖤 Would you have gone?\n\nDevotion by Sydney Jacobson, a dark secret society romance. FREE on Kindle January 2 to 4. Search “Devotion Sydney Jacobson” on Amazon.\n\n#darkromance #booktok #2027tbr #secretsociety #darkromancebooks #freekindlebooks #booktoker #romancebooks",
+   "slike": [
+    {
+     "fajl": "tiktok/slajdsou/sj-ss10-first-read/sj-ss10-first-read-01-1080x1920.jpg",
+     "alt": "Free Jan 2: your first dark read of 2027"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss10-first-read/sj-ss10-first-read-02-1080x1920.jpg",
+     "alt": "Lowe Hale nearly drowns before she even reaches the island. The Order's rule No one leaves at high water."
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss10-first-read/sj-ss10-first-read-03-1080x1920.jpg",
+     "alt": "The man who pulls her out of the sea wants her gone. Cassian “Go home, Marlowe Hale. Before it costs you.”"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss10-first-read/sj-ss10-first-read-04-1080x1920.jpg",
+     "alt": "She stays. And lights his lantern instead of her fiancé's."
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss10-first-read/sj-ss10-first-read-05-1080x1920.jpg",
+     "alt": "Cover of Devotion by Sydney Jacobson. FREE on Kindle January 2 to 4 Amazon: Devotion Sydney Jacobson"
+    }
+   ]
+  },
+  {
+   "id": "sj-ss11-rules-free",
+   "ocena": 7.72,
+   "kada": "2027-01-02T20:00+01:00",
+   "buffer_id": "rezervisano: paket 25.12-04.01",
+   "knjiga": "01-devotion",
+   "title": "Would you survive this secret society? 🖤 Devotion, free until Jan 4",
+   "caption": "Before you can join the Marrow Order, you put your hand on the Ledger and read its rules 🖤 Which one would break you first?\n\nFREE on Kindle right now, until January 4: Devotion by Sydney Jacobson, a dark secret society romance. Search “Devotion Sydney Jacobson” on Amazon.\n\n#darkromance #booktok #secretsociety #darkacademia #darkromancebooks #morallygrey #freekindlebooks",
+   "slike": [
+    {
+     "fajl": "tiktok/slajdsou/sj-ss11-rules-free/sj-ss11-rules-free-01-1080x1920.jpg",
+     "alt": "Would you survive this secret society?"
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss11-rules-free/sj-ss11-rules-free-02-1080x1920.jpg",
+     "alt": "Rule 1 Every debt is collected. Rule 2 No one leaves at high water."
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss11-rules-free/sj-ss11-rules-free-03-1080x1920.jpg",
+     "alt": "Rule 3 A Ward chooses by lantern, and the choice holds until the tide takes one of them."
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss11-rules-free/sj-ss11-rules-free-04-1080x1920.jpg",
+     "alt": "…and Rule 6 A Keeper who breaks his oath goes to the water."
+    },
+    {
+     "fajl": "tiktok/slajdsou/sj-ss11-rules-free/sj-ss11-rules-free-05-1080x1920.jpg",
+     "alt": "Cover of Devotion by Sydney Jacobson. FREE on Kindle until January 4 Amazon: Devotion Sydney Jacobson"
+    }
+   ]
+  }
+ ]
 }
