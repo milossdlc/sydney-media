@@ -1,197 +1,245 @@
 {
-  "opis": "Sydney TikTok (Buffer kanal sydney.jacobson0): sta je zakazano ili objavljeno, da se materijal ne ponavlja. Svaka nova objava se upisuje ovde.",
-  "objave": [
-    {
-      "kada": "2026-12-10T09:20+01:00",
-      "fajlovi": [
-        "devotion/sj-reel-01-1080x1920.mp4"
-      ],
-      "buffer_id": "6b1a5c2ec0e3979f17d29e7e"
-    },
-    {
-      "kada": "2026-12-11T01:00+01:00",
-      "fajlovi": [
-        "devotion/sj-reel-02-1080x1920.mp4"
-      ],
-      "buffer_id": "6b1a5c8beaf8fcd7acb1880b"
-    },
-    {
-      "kada": "2026-12-12T01:00+01:00",
-      "fajlovi": [
-        "devotion/sj-reel-23-1080x1920.mp4"
-      ],
-      "buffer_id": "6b1a5c8cc0e3979f17d2c756"
-    },
-    {
-      "kada": "2026-12-13T01:00+01:00",
-      "fajlovi": [
-        "devotion/sj-reel-15-1080x1920.mp4"
-      ],
-      "buffer_id": "6b1a5c8cdaef79825d882365"
-    },
-    {
-      "kada": "2026-12-14T01:00+01:00",
-      "fajlovi": [
-        "devotion/sj-reel-04-1080x1920.mp4"
-      ],
-      "buffer_id": "6b1a5c8dea9a707d3950671d"
-    },
-    {
-      "kada": "2026-12-15T01:00+01:00",
-      "fajlovi": [
-        "devotion/sj-reel-19-1080x1920.mp4"
-      ],
-      "buffer_id": "6b1a5c8dea9a707d39506720"
-    },
-    {
-      "kada": "2026-12-16T01:00+01:00",
-      "fajlovi": [
-        "devotion/sj-reel-11-1080x1920.mp4"
-      ],
-      "buffer_id": "6b1a5c8e563a660e27a6f150"
-    },
-    {
-      "kada": "2026-12-17T01:00+01:00",
-      "fajlovi": [
-        "devotion/sj-reel-03-1080x1920.mp4"
-      ],
-      "buffer_id": "6b1a5c8edaef79825d8823a0"
-    },
-    {
-      "kada": "2026-12-18T01:00+01:00",
-      "fajlovi": [
-        "devotion/sj-reel-22-1080x1920.mp4"
-      ],
-      "buffer_id": "6b1a5c8fdaef79825d8823a7"
-    },
-    {
-      "kada": "2026-12-19T01:00+01:00",
-      "fajlovi": [
-        "devotion/govor-v2/sj-v2-19-theo-ruze-1080x1920.mp4"
-      ],
-      "format": "video-govor",
-      "buffer_id": "6b1a5c8fdaef79825d8823b4",
-      "napomena": "dorada 18.12. (alati/video/doradi.py, kartice #69 i #73): kraj sa zvukom, poziv na Amazon; Milos 18.12. 00:22: ide posle provere logike, AI gresaka i kvaliteta"
-    },
-    {
-      "kada": "2026-12-22T20:00+01:00",
-      "fajlovi": [
-        "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-01-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-02-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-03-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-04-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-05-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-06-1080x1920.jpg"
-      ],
-      "format": "slajdsou",
-      "ocena": 7.83,
-      "buffer_id": "6b1bb5e62157cbf4de6f23a1",
-      "napomena": "19.12. 20:00 nije objavljeno (Buffer: TikTok trenutno ne objavljuje foto objave); 20.12. zakazano ponovo za 22.12. 20:00"
-    },
-    {
-      "kada": "2026-12-20T01:00+01:00",
-      "fajlovi": [
-        "devotion/govor-v2/sj-v2-20-lowe-tabela-plime-1080x1920.mp4"
-      ],
-      "format": "video-govor",
-      "buffer_id": "6b1bb5e6c1057e0cdfe996df",
-      "napomena": "dorada 18.12. (alati/video/doradi.py, kartice #69 i #73): kraj sa zvukom, poziv na Amazon; Milos 18.12. 00:22: ide posle provere logike, AI gresaka i kvaliteta"
-    },
-    {
-      "kada": "2026-12-20T20:00+01:00",
-      "fajlovi": [
-        "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-01-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-02-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-03-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-04-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-05-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-06-1080x1920.jpg"
-      ],
-      "format": "slajdsou",
-      "ocena": 7.67,
-      "buffer_id": "6b1e58debee0e9daaecbc581"
-    },
-    {
-      "kada": "2026-12-21T01:00+01:00",
-      "fajlovi": [
-        "devotion/govor-v2/sj-v2-21-lowe-ogrlica-1080x1920.mp4"
-      ],
-      "format": "video-govor",
-      "buffer_id": "6b1e58decc218f1d9792f3e1",
-      "napomena": "dorada 18.12. (alati/video/doradi.py, kartice #69 i #73): kraj sa zvukom, poziv na Amazon; Milos 18.12. 00:22: ide posle provere logike, AI gresaka i kvaliteta"
-    },
-    {
-      "kada": "2026-12-18T20:00+01:00",
-      "fajlovi": [
-        "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-01-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-02-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-03-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-04-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-05-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-06-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-07-1080x1920.jpg"
-      ],
-      "format": "slajdsou",
-      "ocena": 8.0,
-      "buffer_id": "6b243c4a80d995fd03b16ca6"
-    },
-    {
-      "kada": "2026-12-22T01:00+01:00",
-      "fajlovi": [
-        "devotion/govor-v2/sj-v2-22-cassian-collector-1080x1920.mp4"
-      ],
-      "format": "video-govor",
-      "buffer_id": "6b1ffe7219a737144a63b485",
-      "napomena": "dorada 18.12. (alati/video/doradi.py, kartice #69 i #73): kraj sa zvukom, poziv na Amazon; Milos 18.12. 00:22: ide posle provere logike, AI gresaka i kvaliteta"
-    },
-    {
-      "kada": "2026-12-24T01:00+01:00",
-      "fajlovi": [
-        "devotion/govor-v2/sj-v2-24-cassian-pletenica-1080x1920.mp4"
-      ],
-      "format": "video-govor",
-      "buffer_id": "6b246f80c0c7ba1de1610e14",
-      "napomena": "dorada 18.12. (alati/video/doradi.py, kartice #69 i #73): kraj sa zvukom, poziv na Amazon; Milos 18.12. 00:22: ide posle provere logike, AI gresaka i kvaliteta"
-    },
-    {
-      "kada": "2026-12-24T20:00+01:00",
-      "fajlovi": [
-        "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-01-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-02-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-03-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-04-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-05-1080x1920.jpg"
-      ],
-      "format": "slajdsou",
-      "ocena": 7.75,
-      "buffer_id": "6b27b459ba690c34a13bc17a"
-    },
-    {
-      "kada": "2026-12-25T20:00+01:00",
-      "fajlovi": [
-        "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-01-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-02-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-03-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-04-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-05-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-06-1080x1920.jpg"
-      ],
-      "format": "slajdsou",
-      "ocena": 7.67,
-      "buffer_id": "6b27b459c7a6e541bd2bc718"
-    },
-    {
-      "kada": "2026-12-26T20:00+01:00",
-      "fajlovi": [
-        "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-01-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-02-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-03-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-04-1080x1920.jpg",
-        "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-05-1080x1920.jpg"
-      ],
-      "format": "slajdsou",
-      "ocena": 7.58,
-      "buffer_id": "6b27b45a425e7504c49bb6f6"
-    }
-  ]
+ "opis": "Sydney TikTok (Buffer kanal sydney.jacobson0): sta je zakazano ili objavljeno, da se materijal ne ponavlja. Svaka nova objava se upisuje ovde.",
+ "objave": [
+  {
+   "kada": "2026-12-10T09:20+01:00",
+   "fajlovi": [
+    "devotion/sj-reel-01-1080x1920.mp4"
+   ],
+   "buffer_id": "6b1a5c2ec0e3979f17d29e7e"
+  },
+  {
+   "kada": "2026-12-11T01:00+01:00",
+   "fajlovi": [
+    "devotion/sj-reel-02-1080x1920.mp4"
+   ],
+   "buffer_id": "6b1a5c8beaf8fcd7acb1880b"
+  },
+  {
+   "kada": "2026-12-12T01:00+01:00",
+   "fajlovi": [
+    "devotion/sj-reel-23-1080x1920.mp4"
+   ],
+   "buffer_id": "6b1a5c8cc0e3979f17d2c756"
+  },
+  {
+   "kada": "2026-12-13T01:00+01:00",
+   "fajlovi": [
+    "devotion/sj-reel-15-1080x1920.mp4"
+   ],
+   "buffer_id": "6b1a5c8cdaef79825d882365"
+  },
+  {
+   "kada": "2026-12-14T01:00+01:00",
+   "fajlovi": [
+    "devotion/sj-reel-04-1080x1920.mp4"
+   ],
+   "buffer_id": "6b1a5c8dea9a707d3950671d"
+  },
+  {
+   "kada": "2026-12-15T01:00+01:00",
+   "fajlovi": [
+    "devotion/sj-reel-19-1080x1920.mp4"
+   ],
+   "buffer_id": "6b1a5c8dea9a707d39506720"
+  },
+  {
+   "kada": "2026-12-16T01:00+01:00",
+   "fajlovi": [
+    "devotion/sj-reel-11-1080x1920.mp4"
+   ],
+   "buffer_id": "6b1a5c8e563a660e27a6f150"
+  },
+  {
+   "kada": "2026-12-17T01:00+01:00",
+   "fajlovi": [
+    "devotion/sj-reel-03-1080x1920.mp4"
+   ],
+   "buffer_id": "6b1a5c8edaef79825d8823a0"
+  },
+  {
+   "kada": "2026-12-18T01:00+01:00",
+   "fajlovi": [
+    "devotion/sj-reel-22-1080x1920.mp4"
+   ],
+   "buffer_id": "6b1a5c8fdaef79825d8823a7"
+  },
+  {
+   "kada": "2026-12-19T01:00+01:00",
+   "fajlovi": [
+    "devotion/govor-v2/sj-v2-19-theo-ruze-1080x1920.mp4"
+   ],
+   "format": "video-govor",
+   "buffer_id": "6b1a5c8fdaef79825d8823b4",
+   "napomena": "dorada 18.12. (alati/video/doradi.py, kartice #69 i #73): kraj sa zvukom, poziv na Amazon; Milos 18.12. 00:22: ide posle provere logike, AI gresaka i kvaliteta"
+  },
+  {
+   "kada": "2026-12-22T20:00+01:00",
+   "fajlovi": [
+    "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-01-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-02-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-03-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-04-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-05-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss03-then-run/sj-ss03-then-run-06-1080x1920.jpg"
+   ],
+   "format": "slajdsou",
+   "ocena": 7.83,
+   "buffer_id": "6b1bb5e62157cbf4de6f23a1",
+   "napomena": "19.12. 20:00 nije objavljeno (Buffer: TikTok trenutno ne objavljuje foto objave); 20.12. zakazano ponovo za 22.12. 20:00"
+  },
+  {
+   "kada": "2026-12-20T01:00+01:00",
+   "fajlovi": [
+    "devotion/govor-v2/sj-v2-20-lowe-tabela-plime-1080x1920.mp4"
+   ],
+   "format": "video-govor",
+   "buffer_id": "6b1bb5e6c1057e0cdfe996df",
+   "napomena": "dorada 18.12. (alati/video/doradi.py, kartice #69 i #73): kraj sa zvukom, poziv na Amazon; Milos 18.12. 00:22: ide posle provere logike, AI gresaka i kvaliteta"
+  },
+  {
+   "kada": "2026-12-20T20:00+01:00",
+   "fajlovi": [
+    "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-01-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-02-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-03-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-04-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-05-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss05-masks/sj-ss05-masks-06-1080x1920.jpg"
+   ],
+   "format": "slajdsou",
+   "ocena": 7.67,
+   "buffer_id": "6b1e58debee0e9daaecbc581"
+  },
+  {
+   "kada": "2026-12-21T01:00+01:00",
+   "fajlovi": [
+    "devotion/govor-v2/sj-v2-21-lowe-ogrlica-1080x1920.mp4"
+   ],
+   "format": "video-govor",
+   "buffer_id": "6b1e58decc218f1d9792f3e1",
+   "napomena": "dorada 18.12. (alati/video/doradi.py, kartice #69 i #73): kraj sa zvukom, poziv na Amazon; Milos 18.12. 00:22: ide posle provere logike, AI gresaka i kvaliteta"
+  },
+  {
+   "kada": "2026-12-18T20:00+01:00",
+   "fajlovi": [
+    "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-01-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-02-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-03-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-04-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-05-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-06-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss01-choice/sj-ss01-choice-07-1080x1920.jpg"
+   ],
+   "format": "slajdsou",
+   "ocena": 8.0,
+   "buffer_id": "6b243c4a80d995fd03b16ca6"
+  },
+  {
+   "kada": "2026-12-22T01:00+01:00",
+   "fajlovi": [
+    "devotion/govor-v2/sj-v2-22-cassian-collector-1080x1920.mp4"
+   ],
+   "format": "video-govor",
+   "buffer_id": "6b1ffe7219a737144a63b485",
+   "napomena": "dorada 18.12. (alati/video/doradi.py, kartice #69 i #73): kraj sa zvukom, poziv na Amazon; Milos 18.12. 00:22: ide posle provere logike, AI gresaka i kvaliteta"
+  },
+  {
+   "kada": "2026-12-24T01:00+01:00",
+   "fajlovi": [
+    "devotion/govor-v2/sj-v2-24-cassian-pletenica-1080x1920.mp4"
+   ],
+   "format": "video-govor",
+   "buffer_id": "6b246f80c0c7ba1de1610e14",
+   "napomena": "dorada 18.12. (alati/video/doradi.py, kartice #69 i #73): kraj sa zvukom, poziv na Amazon; Milos 18.12. 00:22: ide posle provere logike, AI gresaka i kvaliteta"
+  },
+  {
+   "kada": "2026-12-24T20:00+01:00",
+   "fajlovi": [
+    "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-01-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-02-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-03-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-04-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss06-touch-her/sj-ss06-touch-her-05-1080x1920.jpg"
+   ],
+   "format": "slajdsou",
+   "ocena": 7.75,
+   "buffer_id": "6b27b459ba690c34a13bc17a"
+  },
+  {
+   "kada": "2026-12-25T20:00+01:00",
+   "fajlovi": [
+    "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-01-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-02-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-03-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-04-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-05-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss07-watch/sj-ss07-watch-06-1080x1920.jpg"
+   ],
+   "format": "slajdsou",
+   "ocena": 7.67,
+   "buffer_id": "6b27b459c7a6e541bd2bc718"
+  },
+  {
+   "kada": "2026-12-26T20:00+01:00",
+   "fajlovi": [
+    "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-01-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-02-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-03-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-04-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss08-lantern-warning/sj-ss08-lantern-warning-05-1080x1920.jpg"
+   ],
+   "format": "slajdsou",
+   "ocena": 7.58,
+   "buffer_id": "6b27b45a425e7504c49bb6f6"
+  },
+  {
+   "kada": "2026-12-28T20:00+01:00",
+   "fajlovi": [
+    "tiktok/slajdsou/sj-ss09-drowned-chapel/sj-ss09-drowned-chapel-01-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss09-drowned-chapel/sj-ss09-drowned-chapel-02-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss09-drowned-chapel/sj-ss09-drowned-chapel-03-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss09-drowned-chapel/sj-ss09-drowned-chapel-04-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss09-drowned-chapel/sj-ss09-drowned-chapel-05-1080x1920.jpg"
+   ],
+   "format": "slajdsou",
+   "buffer_id": "6b2c59cafd474052d28cbf5b"
+  },
+  {
+   "kada": "2026-12-29T20:00+01:00",
+   "fajlovi": [
+    "devotion/govor-free/sj-free-45-cassian-camac-1080x1920.mp4"
+   ],
+   "format": "video",
+   "buffer_id": "6b2c59cab187c1e57c85ed90"
+  },
+  {
+   "kada": "2026-12-30T20:00+01:00",
+   "fajlovi": [
+    "devotion/govor-free/sj-free-37-lowe-fenjer-1080x1920.mp4"
+   ],
+   "format": "video",
+   "buffer_id": "6b2c59cb2880381f191f2bc1"
+  },
+  {
+   "kada": "2026-12-31T20:00+01:00",
+   "fajlovi": [
+    "tiktok/slajdsou/sj-ss10-first-read/sj-ss10-first-read-01-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss10-first-read/sj-ss10-first-read-02-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss10-first-read/sj-ss10-first-read-03-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss10-first-read/sj-ss10-first-read-04-1080x1920.jpg",
+    "tiktok/slajdsou/sj-ss10-first-read/sj-ss10-first-read-05-1080x1920.jpg"
+   ],
+   "format": "slajdsou",
+   "buffer_id": "6b2c59cca67e7d5caa59b088"
+  },
+  {
+   "kada": "2027-01-01T20:00+01:00",
+   "fajlovi": [
+    "devotion/govor-free/sj-free-28-cassian-penrose-1080x1920.mp4"
+   ],
+   "format": "video",
+   "buffer_id": "6b2c59cccf4001168b3e9ddd"
+  }
+ ]
 }
